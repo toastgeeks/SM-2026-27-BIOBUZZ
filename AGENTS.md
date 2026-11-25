@@ -17,7 +17,7 @@ The Pedro Quickstart package `org.firstinspires.ftc.teamcode.pedro` stays Java. 
 
 ## This robot
 
-Hardware configuration `bi2w`. `hardwareMap` names must match these strings. Use `HardwareNames`.
+Hardware configuration `sweet3`. `hardwareMap` names must match these strings. Use `HardwareNames`.
 
 | Device | Name |
 |---|---|
@@ -31,7 +31,7 @@ Hardware configuration `bi2w`. `hardwareMap` names must match these strings. Use
 | Expansion Hub 2 | `feed` |
 | Expansion Hub 3 | `intake` |
 
-Directions already chosen: both left drive motors reversed, intake reversed, both flywheels reversed. The same power command goes to both flywheels, and they are not opposing.
+Directions already chosen: front left, front right, and back left reversed; back right forward. Intake reversed, both flywheels reversed. The same power command goes to both flywheels, and they are not opposing.
 
 Both flywheels have working encoders (verified 2026-11-12: they read within one 20 ticks/s step of each other). `Shooter` runs each in `RUN_USING_ENCODER` with the same PIDF, so each hub loop uses its own encoder. Bench OpModes keep `RUN_WITHOUT_ENCODER` and read flywheel1 position and velocity.
 
