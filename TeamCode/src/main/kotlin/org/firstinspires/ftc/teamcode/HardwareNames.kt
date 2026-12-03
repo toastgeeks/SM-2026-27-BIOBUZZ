@@ -1,12 +1,13 @@
 package org.firstinspires.ftc.teamcode
 
 /**
- * Device names from the Control Hub configuration "sweet2".
+ * Device names from the Control Hub configuration "sweet3".
  *
- * Control Hub drivetrain
+ * Control Hub drivetrain. Ports 1 and 2 were swapped from sweet2 on 2026-11-24:
+ * those leads turned the opposite corners.
  *   motor 0: backLeftMotor
- *   motor 1: frontLeftMotor
- *   motor 2: backRightMotor
+ *   motor 1: backRightMotor
+ *   motor 2: frontLeftMotor
  *   motor 3: frontRightMotor
  *   I2C bus 1: pinpoint
  *

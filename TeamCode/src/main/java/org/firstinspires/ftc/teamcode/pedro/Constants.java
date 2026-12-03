@@ -19,8 +19,10 @@ import org.firstinspires.ftc.teamcode.HardwareNames;
 public class Constants {
     public static MecanumConfig drivetrainConfig = new MecanumConfig(
             c -> {
-                // Same motors and directions as DriveTrainTest on sweet2.
+                // Same motors and directions as DriveTrainTest on sweet3.
                 // Positive power rolls each wheel forward.
+                // Directions stay on the corner name. sweet3 renamed ports 1 and 2,
+                // which also flips those two leads to tread-forward.
                 c.frontLeftName.set(HardwareNames.FRONT_LEFT);
                 c.frontRightName.set(HardwareNames.RIGHT_FRONT);
                 c.backLeftName.set(HardwareNames.BACK_LEFT);
