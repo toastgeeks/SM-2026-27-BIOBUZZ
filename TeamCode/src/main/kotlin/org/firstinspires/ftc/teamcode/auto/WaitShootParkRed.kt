@@ -7,8 +7,8 @@ import org.firstinspires.ftc.teamcode.auto.route.*
  * Start in C6 with the back on the far wall, facing the audience. Wait 8 s, shoot, then PARK in
  * A5.
  */
-@Autonomous(name = "Far Start Park Red", group = "Auto")
-class FarStartParkRed : RouteAuto(
+@Autonomous(name = "Wait Shoot Park Red", group = "Auto")
+class WaitShootParkRed : RouteAuto(
     route(start = C6 against FAR, facing = FAR) {
         wait(5000)
         shoot(velocity = 1137, feedSeconds = 3)
